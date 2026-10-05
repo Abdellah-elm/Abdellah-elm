@@ -69,7 +69,7 @@ Passionate about **quantum computing & AI**, researching **Quantum Machine Learn
 ####  **Research Intern**  
 **LPRI-EMSI** | *Feb 2026 – Present* | Casablanca  
 - **QML anomaly detection** with hybrid quantum-classical models (PennyLane, Qiskit)  
-- Quantum kernel evaluation methodology (IEEE ICTAI 2026 submission)  
+- Quantum kernel evaluation methodology (IEEE ICTAI 2026 )  
 
 #### 🧑‍💻 **Software Developer Intern**  
 **Pragmatic Consulting** | *Jul/Aug 2025*  
