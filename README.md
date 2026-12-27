@@ -305,9 +305,18 @@ Development of a football analytics platform, Python applications, API integrati
   <img width="100%" src="https://streak-stats.demolab.com/?user=Abdellah-elm&theme=github-dark-blue&hide_border=true&background=0D1117&ring=1F6FEB&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub Contribution Streak"/>
 </p>
 
+
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abdellah-elm/Abdellah-elm/output/github-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abdellah-elm/Abdellah-elm/output/github-snake.svg"/>
+    <img width="100%" alt="Animated Contribution Graph" src="https://raw.githubusercontent.com/Abdellah-elm/Abdellah-elm/output/github-snake.svg"/>
+  </picture>
+</p>
+
 <details>
   <summary><strong>Detailed Development Statistics</strong></summary>
-
   <br>
 
   <p align="center">
