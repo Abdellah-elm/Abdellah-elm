@@ -1,160 +1,153 @@
-<h1 align="center">
+<!-- GitHub profile README · Abdellah Elmlih -->
 
-   Hi, I'm <a href="https://www.linkedin.com/in/abdellah-elmlih-09793b265/"><span style="color:#4682B4;">Abdellah EL MLIH</span></a>
-
-  <p align="center">
-
-     Research Intern @ LPRI  |  Computer Engineering @ EMSI 
-
-  </p>
-
-</h1>
+<h1 align="center">Abdellah Elmlih</h1>
 
 <p align="center">
-  <em>Building hybrid quantum-classical models & production LLMOps/MLOps systems | Casablanca, Morocco</em>
+  <strong>AI & Software Engineer · Quantum Machine Learning Researcher</strong><br>
+  4th-year Computer Engineering student at EMSI · Casablanca, Morocco
 </p>
 
-<img align="right" src="https://komarev.com/ghpvc/?username=Abdellah-elm&color=blue&style=flat-square" alt="Profile Views" />
-
----
-
-###  About Me
-
-Passionate about **quantum computing & AI**, researching **Quantum Machine Learning (QML)** at **LPRI-EMSI**. From quantum kernel evaluation (IEEE ICTAI 2026) to production LLMOps systems.
-
--  **AEGISQ**  Winner, Innovation hackathon (EIC-V2) — adaptive post-quantum cryptography framework
--  **GuardRAG**  production RAG assistant live on HuggingFace Spaces (guardrails · multi-model routing · semantic caching · observability)
--  **Velox**  LLM inference engine built from scratch: KV cache → static batching (×4.3 throughput on T4) → OpenAI-compatible API
-
-> **Read the full technical deep-dive (for GuardRAG & Velox):** [From Pre-trained Weights to Live on Anyone's Phone: How I Built a Complete AI Stack](https://medium.com/@abdellahelmlih/from-pre-trained-weights-to-live-on-anyones-phone-how-i-built-a-complete-ai-stack-as-a-3rd-year-5d76b234bb35)
-
-> **Read the full technical deep-dive (for AEGISQ):** [Post-quantum encryption shipped in 2024. Deciding how much of it to use is the part nobody solved.](https://medium.com/p/fc662fc0de7c?postPublishedType=initial)
----
-
-###  Projects
-
-<!-- Flagship LLMOps Projects -->
 <p align="center">
-  <a href="https://github.com/Abdellah-elm/guard_RAG">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Abdellah-elm&repo=guard_RAG&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/Abdellah-elm/velox">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Abdellah-elm&repo=velox&theme=tokyonight&hide_border=true" />
-  </a>
+  <a href="https://www.linkedin.com/in/abdellah-elmlih-09793b265/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="https://doi.org/10.1109/ICTAI70596.2026.0027"><img alt="IEEE publication" src="https://img.shields.io/badge/IEEE-Research%20Paper-00629B?style=flat-square&logo=ieee&logoColor=white"></a>
+  <a href="https://layvay-guard-rag.hf.space/"><img alt="GuardRAG live demo" src="https://img.shields.io/badge/GuardRAG-Live%20Demo-FFD21E?style=flat-square&logo=huggingface&logoColor=black"></a>
+  <a href="mailto:abdellahelmlih@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-555555?style=flat-square&logo=gmail&logoColor=white"></a>
 </p>
 
-<!-- Quantum & Security -->
 <p align="center">
-  <a href="https://github.com/Abdellah-elm/AEGISQ">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Abdellah-elm&repo=AEGISQ&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/Abdellah-elm/HQCNN">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Abdellah-elm&repo=HQCNN&theme=tokyonight&hide_border=true" />
-  </a>
-</p>
-
-<!-- Web & ML -->
-<p align="center">
-  <a href="https://github.com/Abdellah-elm/sondage-app">
-   <img src="https://github-readme-stats.vercel.app/api/pin/?username=Abdellah-elm&repo=sondage-app&theme=tokyonight&hide_border=true" />
-  <a href="https://github.com/Abdellah-elm/EventShop">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Abdellah-elm&repo=EventShop&theme=tokyonight&hide_border=true" />
-  </a>
+  I build reliable AI systems, from model inference and retrieval to deployment and evaluation.<br>
+  My research investigates what makes quantum machine learning models work — and when classical methods can reproduce their behavior.
 </p>
 
 ---
 
-###  Experience
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <b>IEEE ICTAI 2026</b><br>
+      First-author research publication<br>
+      <a href="https://doi.org/10.1109/ICTAI70596.2026.0027">Read paper</a>
+    </td>
+    <td align="center" width="33%">
+      <b>4.3× throughput</b><br>
+      LLM inference vs. naive baseline on T4<br>
+      <a href="https://github.com/Abdellah-elm/velox">Velox</a>
+    </td>
+    <td align="center" width="33%">
+      <b>213 questions</b><br>
+      Evaluated on a live RAG deployment<br>
+      <a href="https://github.com/Abdellah-elm/guard_RAG">GuardRAG</a>
+    </td>
+  </tr>
+</table>
 
-####  **Research Intern**  
-**LPRI-EMSI** | *Feb 2026 – Present* | Casablanca  
-- **QML anomaly detection** with hybrid quantum-classical models (PennyLane, Qiskit)  
-- Quantum kernel evaluation methodology (IEEE ICTAI 2026 )  
+## Research & publications
 
-#### 🧑‍💻 **Software Developer Intern**  
-**Pragmatic Consulting** | *Jul/Aug 2025*  
-- **Football analytics platform** 
-- **N8N automation**: 80% time savings on social workflows  
-- Python OOP + DB design for scalable systems  
+### Published — IEEE ICTAI 2026
+
+**Does a Quantum Kernel Need Its Entanglement? A Reusable Test, with a ZZ Case Study across Clinical Data**
+
+Abdellah Elmlih, Zineb Hidila, Mohamed Tabaa
+
+A reusable experimental framework for testing whether entanglement contributes meaningfully to quantum kernel behavior, with a ZZ feature-map case study across clinical datasets.
+
+[IEEE paper · DOI](https://doi.org/10.1109/ICTAI70596.2026.0027)
+
+### Ongoing research
+
+- **Quantum kernel dequantization:** deterministic classical evaluation of canonical full-entanglement ZZ feature maps at fixed repetition depth. [Reproducibility notebooks and numerical validation](https://github.com/Abdellah-elm/ZZFEATUREMAP).
+- **Quantum model interpretability:** counterfactual locality audits and interventions to investigate what individual quantum measurements contribute to model behavior.
+- **Hybrid quantum-classical learning:** experimental comparisons, ablations, and classical baselines using Qiskit, PennyLane, and PyTorch.
+
+## Selected projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Abdellah-elm/guard_RAG">GuardRAG ↗</a></h3>
+      <p><strong>Reliable retrieval-augmented generation</strong></p>
+      <p>A production-oriented assistant over Qiskit and IBM Quantum documentation, with hybrid retrieval, reranking, PII redaction, faithfulness checks, model routing, semantic caching, and end-to-end observability.</p>
+      <p><strong>Results:</strong> 84.6% Recall@5 on 130 retrieval questions; 0 fabricated answers on 20 out-of-scope probes.</p>
+      <p><sub>FastAPI · Qdrant · Groq · Langfuse · Redis · Docker</sub></p>
+      <a href="https://github.com/Abdellah-elm/guard_RAG">Source</a> · <a href="https://layvay-guard-rag.hf.space/">Live demo</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Abdellah-elm/velox">Velox ↗</a></h3>
+      <p><strong>LLM inference engine from scratch</strong></p>
+      <p>Manual KV caching, static and continuous batching, block-based memory management, an OpenAI-compatible streaming API, and Prometheus metrics. Integrated as an optional GuardRAG backend.</p>
+      <p><strong>Results:</strong> 146.2 tokens/s vs. a 33.9 tokens/s naive baseline (Qwen2.5-0.5B, T4, batch size 4).</p>
+      <p><sub>PyTorch · Transformers · FastAPI · Prometheus · CUDA</sub></p>
+      <a href="https://github.com/Abdellah-elm/velox">Source & benchmarks</a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3><a href="https://github.com/Abdellah-elm/AEGISQ">AEGIS-Q ↗</a></h3>
+      <p><strong>Adaptive post-quantum cryptography</strong></p>
+      <p>A research prototype for adaptive ML-KEM security-level selection, with threat detection, controlled simulation, and NSL-KDD validation.</p>
+      <p><strong>Award:</strong> Winner, EMSI Inventors Cup (EIC-V2), 2026.</p>
+      <p><sub>Python · Machine learning · Qiskit · Post-quantum cryptography</sub></p>
+      <a href="https://github.com/Abdellah-elm/AEGISQ">Source & methodology</a>
+    </td>
+    <td valign="top">
+      <h3><a href="https://github.com/Abdellah-elm/HQCNN">HQCNN ↗</a></h3>
+      <p><strong>Hybrid quantum-classical neural network</strong></p>
+      <p>A reproduction of a medical-image architecture combining a classical CNN with a 4-qubit variational quantum circuit, evaluated using PathMNIST.</p>
+      <p><sub>PyTorch · PennyLane · MedMNIST</sub></p>
+      <a href="https://github.com/Abdellah-elm/HQCNN">Implementation</a>
+    </td>
+  </tr>
+</table>
+
+**More work:** [QSVM — quantum kernel pipeline](https://github.com/Abdellah-elm/QSVM) · [QCNN — quantum convolutional networks](https://github.com/Abdellah-elm/QCNN) · [EventShop — Django application](https://github.com/Abdellah-elm/EventShop) · [All repositories](https://github.com/Abdellah-elm?tab=repositories)
+
+## Experience
+
+| Role | Focus |
+| :--- | :--- |
+| **AI & Software Engineer — Junk Away**<br>Montréal, Canada (remote) · Nov 2026 – Present | Developing business software and AI-assisted workflows, including pricing estimation, operational automation, and logistics optimization. |
+| **Research Intern — LPRI, EMSI**<br>Casablanca · Feb 2026 – Present | Researching quantum machine learning, quantum kernel evaluation, hybrid models, and rigorous experimental methodology. |
+| **Software Developer Intern — Pragmatic Consulting**<br>Aug 2024 & Jul 2025 | Built a football analytics platform and developed Python applications, API integrations, and n8n workflow automation. |
+
+## Education & recognition
+
+**EMSI — Computer Engineering (5-year engineering degree)**  
+2023–2028 (expected) · Fourth year
+
+- Ranked first during the preparatory cycle; annual average of **16.77/20** in the third year.
+- **Winner — EMSI Inventors Cup (EIC-V2)**, 2026, for AEGIS-Q.
+- **Co-organizer — Qiskit Fall Fest EMSI 2026**, including technical workshops and a 36-hour hackathon.
+- **National Biology Olympiad finalist — 4th place nationally**.
+- Admitted to the **Algoverse AI Research Program** with a 30% scholarship.
+- Selected training: DeepLearning.AI deep learning coursework, Mathematics for Machine Learning and Data Science, and DevOps Mastery.
+
+## Technical skills
+
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white">
+  <img alt="Qiskit" src="https://img.shields.io/badge/Qiskit-6929C4?style=flat-square&logo=qiskit&logoColor=white">
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
+</p>
+
+| Area | Tools & methods |
+| :--- | :--- |
+| **AI & ML** | PyTorch, scikit-learn, Transformers, RAG, model evaluation, inference optimization |
+| **Quantum computing** | Qiskit, PennyLane, quantum kernels, variational circuits, hybrid models |
+| **Software engineering** | Python, Java, JavaScript, FastAPI, Django, Node.js, REST APIs, Git |
+| **Data & infrastructure** | PostgreSQL, Qdrant, Redis, Docker, Linux, Langfuse, Prometheus |
+
+## Technical writing
+
+- [From Pre-trained Weights to Live on Anyone's Phone: How I Built a Complete AI Stack](https://medium.com/@abdellahelmlih/from-pre-trained-weights-to-live-on-anyones-phone-how-i-built-a-complete-ai-stack-as-a-3rd-year-5d76b234bb35) — GuardRAG and Velox, architecture and engineering decisions.
+- [Post-quantum encryption shipped in 2024. Deciding how much of it to use is the part nobody solved.](https://medium.com/p/fc662fc0de7c?postPublishedType=initial) — the motivation and design behind AEGIS-Q.
 
 ---
 
-###  Education & Achievements
-
-| Category | Details |
-|----------|---------|
-|  **Degree** | B.Eng Computer Engineering (3rd Yr) – EMSI |
-|  **Award** | **Winner – EIC-V2** — AEGIS-Q post-quantum cryptography framework |
-|  **Award** | National Olympiad – **4th place** |
-|  **Certs** | DeepLearning.AI Specialization (Neural Nets, CNNs, Sequence Models) |
-|  **Certs** |Mathematics for Machine Learning and Data Science|
-|  **Certs** |DevOps Mastery|
----
-
-### 💻 Tech Stack
-
 <p align="center">
-  <a href="https://pennylane.ai/"><img src="https://img.shields.io/badge/PennyLane-%23F79256?style=for-the-badge&logoColor=white" /></a>
-  <a href="https://qiskit.org/"><img src="https://img.shields.io/badge/Qiskit-%23F05A24?style=for-the-badge&logoColor=white" /></a>
-  <a href="https://www.tensorflow.org/quantum"><img src="https://img.shields.io/badge/TensorFlow_Quantum-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" /></a>
-  <a href="https://pytorch.org/"><img src="https://img.shields.io/badge/PyTorch-%23EE4C2C?style=for-the-badge&logo=PyTorch&logoColor=white" /></a>
-  <a href="https://scikit-learn.org/"><img src="https://img.shields.io/badge/scikit--learn-%23F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" /></a>
-</p>
-
-<p align="center">
-  <a href="https://python.org/"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /></a>
-  <a href="https://www.javascript.com/"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" /></a>
-  <a href="https://react.dev/"><img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=%2361DAFB" /></a>
-  <a href="https://nodejs.org/"><img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" /></a>
-  <a href="https://www.cprogramming.com/"><img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" /></a>
-  <a href="https://git-scm.com/"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" /></a>
-  <a href="https://www.php.net/"><img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" /></a>
-  <a href="https://cplusplus.com/"><img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" /></a>
-</p>
-
-<p align="center">
-  <a href="https://postgresql.org/"><img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" /></a>
-  <a href="https://www.docker.com/"><img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" /></a>
-  <a href="https://aws.amazon.com/"><img src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white" /></a>
-  <a href="https://www.linux.org/"><img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" /></a>
-  <a href="https://www.html5rocks.com/"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" /></a>
-  <a href="https://developer.mozilla.org/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" /></a>
-  <a href="https://n8n.io/"><img src="https://img.shields.io/badge/n8n-F05A24?style=for-the-badge&logo=n8n&logoColor=white" /></a>
-  <a href="https://prometheus.io/"><img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" /></a>
-  <a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" /></a>
-</p>
-
----
-
-###  GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Abdellah-elm&theme=tokyonight&hide_border=true" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdellah-elm&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
----
-
-###  Connect
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/abdellah-elmlih-09793b265/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:abdellahelmlih@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://layvay-guard-rag.hf.space/">
-    <img src="https://img.shields.io/badge/GuardRAG%20Live-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="GuardRAG Demo" />
-  </a>
-  <a href="https://github.com/Abdellah-elm?tab=repositories">
-    <img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=github&logoColor=white" alt="Repos" />
-  </a>
-</p>
-
-<p align="center">
-<a href="https://mapmyvisitors.com/web/1c0ij" title="Visit tracker"><img src="https://mapmyvisitors.com/map.png?d=9jTjR5ya1AWlZPJ3HNhJIX_99iE64RCv9DDhboelT8E&cl=ffffff" /></a>
+  <a href="https://www.linkedin.com/in/abdellah-elmlih-09793b265/">LinkedIn</a> ·
+  <a href="mailto:abdellahelmlih@gmail.com">Email</a> ·
+  <a href="https://github.com/Abdellah-elm?tab=repositories">Repositories</a>
 </p>
