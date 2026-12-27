@@ -113,8 +113,6 @@ A reusable experimental framework for testing whether entanglement contributes m
 
 **EMSI — Computer Engineering (5-year engineering degree)**  
 2023–2028 (expected) · Fourth year
-
-- Ranked first during the preparatory cycle; annual average of **16.77/20** in the third year.
 - **Winner — EMSI Inventors Cup (EIC-V2)**, 2026, for AEGIS-Q.
 - **Co-organizer — Qiskit Fall Fest EMSI 2026**, including technical workshops and a 36-hour hackathon.
 - **National Biology Olympiad finalist — 4th place nationally**.
