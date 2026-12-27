@@ -16,7 +16,7 @@
 
 <p align="center">
   I build reliable AI systems, from model inference and retrieval to deployment and evaluation.<br>
-  My research investigates what makes quantum machine learning models work — and when classical methods can reproduce their behavior.
+  My research investigates what makes quantum machine learning models work and when classical methods can reproduce their behavior.
 </p>
 
 ---
